@@ -25,6 +25,6 @@ git add -A && git commit -m "Update web build" && git push
 
 ## What works on the web
 
-Sign up with phone (SMS code), profile, random video chat with chat/next/report/block, recent
+Sign in with Google (Google Identity Services button; phone sign-in is not offered on the web), profile, random video chat with chat/next/report/block, recent
 people, settings. Premium can't be bought on the web (store purchases are in the Android/iOS apps);
-the web shows the plans read-only. Google/Apple sign-in are mobile-only for now.
+the web shows the plans read-only. Apple sign-in is iOS-only. The Google web client ID is `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` in `mobile/.env`, and the backend's `GOOGLE_CLIENT_IDS` must include it.
